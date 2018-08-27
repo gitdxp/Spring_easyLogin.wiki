@@ -1,0 +1,20 @@
+Welcome to the Spring_easyLogin wiki!
+在启动jetty服务器的时候报错了：关键日志如下：
+[INFO] Extract E:\dxp\projects\java_project\chapter1\target\chapter1-1.0-SNAPSHOT.war to E:\dxp\projects\java_project\chapter1\target\work\webapp
+[WARNING] Failed startup of context org.mortbay.jetty.plugin.Jetty6PluginWebAppContext@23382f76{/bbs,E:\dxp\projects\java_project\chapter1\target\chapter1-1.0-SNAPSHOT.war}
+java.lang.reflect.InvocationTargetException
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at  
+	......
+Caused by: java.lang.NoClassDefFoundError: Lorg/springframework/beans/factory/access/BeanFactoryReference;
+	at java.lang.Class.getDeclaredFields0(Native Method)
+	......
+Caused by: java.lang.ClassNotFoundException: org.springframework.beans.factory.access.BeanFactoryReference
+	at org.codehaus.plexus.classworlds.strategy.SelfFirstStrategy.loadClass(SelfFirstStrategy.java:50)
+	......
+[ERROR] Nested in java.lang.reflect.InvocationTargetException:
+java.lang.NoClassDefFoundError: Lorg/springframework/beans/factory/access/BeanFactoryReference;
+	at java.lang.Class.getDeclaredFields0(Native Method)
+	at java.lang.Class.privateGet
+        ......
